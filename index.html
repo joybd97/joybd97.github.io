@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Md. Mania Ahmed Joy — Software Engineer</title>
+  <meta name="description" content="Md. Mania Ahmed Joy, Software Engineer III in Dhaka, Bangladesh: projects, skills, experience and education.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%235dff94'/></svg>">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="brand" href="#gateway"><span class="mark"></span><span id="brand-name"></span></a>
+    <div class="request mono" aria-hidden="true">
+      <span class="verb">GET</span> <span id="route">/</span>
+      <span class="status">200</span>
+    </div>
+    <nav class="tools" aria-label="Site tools">
+      <button id="btn-palette" class="chip mono" type="button">Commands <kbd>Ctrl K</kbd></button>
+      <button id="btn-reader" class="chip mono" type="button" aria-pressed="false">Reader</button>
+      <button id="btn-theme" class="chip mono" type="button">Theme</button>
+    </nav>
+  </header>
+
+  <main id="main"></main>
+
+  <nav class="trace mono" aria-label="Sections">
+    <div class="trace-head"><span>trace</span><span id="trace-time">0 ms</span></div>
+    <ol id="spans"></ol>
+  </nav>
+
+  <dialog id="project" aria-labelledby="project-title"></dialog>
+
+  <dialog id="palette" aria-label="Command palette">
+    <input id="palette-input" class="mono" type="text" placeholder="Type a command…" autocomplete="off" spellcheck="false" aria-label="Search commands">
+    <ul id="palette-list"></ul>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+
+  <script type="module" src="js/ui.js"></script>
+</body>
+</html>
